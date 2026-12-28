@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hello, I'm Peninah! 👋
 
-<!--
-**LilianPeninah/LilianPeninah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I hold a Diploma in Data Science and Analytics from Zetech University. In January 2027, I plan to continue my academic journey at KCA University, pursuing a degree in Data Science, with expected completion in 2028 or 2029.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am passionate about data, mathematics and technology, particularly how they can be applied to solve real-world problems.
+
+My interests include Machine Learning, AI and Robotics, Data Analytics and Quantitative Research.
+
+I enjoy exploring new technologies, developing practical projects and continuously improving my technical and analytical skills.
+
+My long-term goal is to become a skilled data professional and explore advanced applications of intelligent systems and data-driven solutions.
