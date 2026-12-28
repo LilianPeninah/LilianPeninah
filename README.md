@@ -1,4 +1,4 @@
-# Hello, I'm Lilian Wanja! 👋
+# Hello 👋
 
 ## About 
 
@@ -19,15 +19,10 @@ My long-term goal is to become a skilled data professional and explore advanced 
 During my industrial attachment at Prysis Solution Limited, I gained practical workplace experience and developed my communication, organizational and administrative skills.
 
 My responsibilities and exposure included:
-
-Preparing and organizing reports.
-
-Supporting financial tracking and record management.
-
-Arranging and maintaining business documents.
-
-Developing communication and coordination skills through workplace interactions.
-
-Gaining exposure to how organized information and records support business operations.
+- Preparing and organizing reports.
+- Supporting financial tracking and record management.
+- Arranging and maintaining business documents.
+- Developing communication and coordination skills through workplace interactions.
+- Gaining exposure to how organized information and records support business operations.
 
 This experience strengthened my interest in developing technology-driven solutions for document organization and information management. It also inspired the idea behind my Parcel Document Management System project.
