@@ -1,4 +1,4 @@
-# Hello, I'm Peninah! 👋
+# Hello, I'm Lilian Wanja! 👋
 
 ## About 
 
