@@ -14,7 +14,7 @@ My long-term goal is to become a skilled data professional and explore advanced 
 
 ## Professional Experience
 
-## Attachment Student — Prysis Solution Limited
+### Attachment Student — Prysis Solution Limited
 
 During my industrial attachment at Prysis Solution Limited, I gained practical workplace experience and developed my communication, organizational and administrative skills.
 
